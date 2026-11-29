@@ -59,6 +59,15 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.17.56",
+          "date": "29/11/2026",
+          "items": [
+            "Đẩy khối: dừng ở mặt vật cản gần nhất, kiểm tra theo diện tích chồng thật nên không còn đẩy xuyên vật cản mỏng.",
+            "Đẩy khối: tự làm mới danh sách mặt khi Ctrl+Z / scale; pushpull có đo kiểm, tự bù khi nhóm bị scale lệch trục.",
+            "Cắt đôi: nhớ lựa chọn lần trước (chế độ trục / 2 điểm, trục, góc xéo)."
+          ]
+        },
+        {
           "version": "1.17.39",
           "date": "28/11/2026",
           "items": [
@@ -79,7 +88,8 @@
       "desc_en": "A modeling toolset in one bar: make faces, push blocks, hide/show, split in two, rotate, explode DC, align, dimensions and Lo Ban ruler, slat division, thickness, panel recovery, point cluster.",
       "releases": {
         "1.16.8": "1.0.1",
-        "1.17.39": "1.0.2"
+        "1.17.39": "1.0.2",
+        "1.17.56": "1.0.3"
       }
     },
     {
