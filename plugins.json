@@ -159,7 +159,7 @@
     {
       "id": "ht_san_xuat",
       "name": "HT sản xuất",
-      "desc": "Bộ công cụ sản xuất CNC trong một thanh: kiểm tra lỗi, vượt khổ, loại ván; nesting xếp ván lên tấm; xếp tấm thủ công; đồng bộ theo ID; xuất DXF; gắn label; chống bay.",
+      "desc": "Bộ công cụ sản xuất CNC trong một thanh: kiểm tra lỗi, vượt khổ, loại ván; nesting xếp ván lên tấm; xếp tấm thủ công; đồng bộ theo ID; xuất DXF; gắn label; chống bay; mô phỏng G-code.",
       "category": "Sản xuất",
       "price": 0,
       "loader": "HT_san_xuat.rb",
@@ -167,6 +167,14 @@
       "rbz_prefix": "HT_san_xuat",
       "min_su": 2020,
       "changelog": [
+        {
+          "version": "1.2.77",
+          "date": "04/12/2026",
+          "items": [
+            "Thêm công cụ Mô phỏng G-code: xem đường chạy dao 3D, phôi bị cắt dần, mã lệnh.",
+            "Xếp tấm và Nesting cải tiến hiệu năng; bỏ bộ đo hiệu năng và các dòng in chẩn đoán."
+          ]
+        },
         {
           "version": "1.2.61",
           "date": "28/11/2026",
@@ -198,12 +206,13 @@
           ]
         }
       ],
-      "desc_en": "A CNC production toolset in one bar: check errors, oversize and board type; nest boards onto sheets; manual sheet layout; sync by ID; DXF export; labeling; anti-float.",
+      "desc_en": "A CNC production toolset in one bar: check errors, oversize and board type; nest boards onto sheets; manual sheet layout; sync by ID; DXF export; labeling; anti-float; G-code simulation.",
       "releases": {
         "1.2.24": "1.0.1",
         "1.2.40": "1.0.2",
         "1.2.47": "1.0.3",
-        "1.2.61": "1.0.4"
+        "1.2.61": "1.0.4",
+        "1.2.77": "1.0.5"
       }
     },
     {
