@@ -168,6 +168,14 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.2.85",
+          "date": "04/12/2026",
+          "items": [
+            "Chống bay: giữ màu và số đã gán sau khi thoát lệnh.",
+            "Xuất DXF: tên file/thư mục có thêm giây; số lớn giữa tấm ghi -1 (mặt trước) / -0 (mặt sau); sửa tô màu lỗ lồng nhau."
+          ]
+        },
+        {
           "version": "1.2.77",
           "date": "04/12/2026",
           "items": [
@@ -212,7 +220,8 @@
         "1.2.40": "1.0.2",
         "1.2.47": "1.0.3",
         "1.2.61": "1.0.4",
-        "1.2.77": "1.0.5"
+        "1.2.77": "1.0.5",
+        "1.2.85": "1.0.6"
       }
     },
     {
