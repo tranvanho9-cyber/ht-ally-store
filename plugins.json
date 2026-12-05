@@ -104,6 +104,14 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.6.25",
+          "date": "05/12/2026",
+          "items": [
+            "Nút Vát/Thống kê trên màn hình thống nhất cỡ 112×34; icon đồng nhất màu #4A9DEB.",
+            "Gỡ dòng in chẩn đoán trong In tem; tác giả hiển thị là HT."
+          ]
+        },
+        {
           "version": "1.6.17",
           "date": "26/11/2026",
           "items": [
@@ -129,7 +137,8 @@
       "releases": {
         "1.6.5": "1.0.1",
         "1.6.16": "1.0.2",
-        "1.6.17": "1.0.3"
+        "1.6.17": "1.0.3",
+        "1.6.25": "1.0.4"
       }
     },
     {
