@@ -177,6 +177,14 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.2.94",
+          "date": "05/12/2026",
+          "items": [
+            "Gắn label: bỏ tiền tố \"__số.\" trong tên, tránh ghi ID hai lần trên nhãn.",
+            "Nesting CNC: mặt trên và mặt dưới tấm cùng đường viền, bỏ nét thừa nhỏ hơn đường kính dao chỉ có ở mặt trên."
+          ]
+        },
+        {
           "version": "1.2.87",
           "date": "05/12/2026",
           "items": [
@@ -239,7 +247,8 @@
         "1.2.61": "1.0.4",
         "1.2.77": "1.0.5",
         "1.2.85": "1.0.6",
-        "1.2.87": "1.0.7"
+        "1.2.87": "1.0.7",
+        "1.2.94": "1.0.8"
       }
     },
     {
