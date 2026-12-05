@@ -189,6 +189,15 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.2.87",
+          "date": "05/12/2026",
+          "items": [
+            "Nhãn dán cạnh: mỗi cạnh dán cạnh có một tam giác ở giữa cạnh, không gộp theo chuỗi.",
+            "Đọc đúng tên nẹp khi dữ liệu ABF/ZSU ở dạng mảng phẳng (Xếp tấm, Nesting)."
+          ],
+          "av": "1.0.7"
+        },
+        {
           "version": "1.2.85",
           "date": "04/12/2026",
           "items": [
@@ -248,11 +257,12 @@
         "1.2.47": "1.0.3",
         "1.2.61": "1.0.4",
         "1.2.77": "1.0.5",
-        "1.2.85": "1.0.6"
+        "1.2.85": "1.0.6",
+        "1.2.87": "1.0.7"
       },
-      "version": "1.2.85",
-      "av": "1.0.6",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_san_xuat_v1_2_85.rbz"
+      "version": "1.2.87",
+      "av": "1.0.7",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_san_xuat_v1_2_87.rbz"
     },
     {
       "id": "ht_dinamic",
