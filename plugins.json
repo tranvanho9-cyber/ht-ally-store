@@ -280,6 +280,14 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.26.263",
+          "date": "10/12/2026",
+          "items": [
+            "Tủ gầm thang: thêm Chân khung.",
+            "Gỡ nút Hướng dẫn và dòng in chẩn đoán; nút trên màn hình thống nhất 112×34; tác giả hiển thị là HT."
+          ]
+        },
+        {
           "version": "1.26.246",
           "date": "24/11/2026",
           "items": [
@@ -289,7 +297,8 @@
       ],
       "desc_en": "Quickly create furniture models (wardrobes, kitchen cabinets, beds, tables, chairs...) from production parameters. Includes a Templates tab, My templates (save, export and import .htmau files), detailed parameters, quick edit and a DC library.",
       "releases": {
-        "1.26.246": "1.0.1"
+        "1.26.246": "1.0.1",
+        "1.26.263": "1.0.2"
       }
     }
   ]
