@@ -212,6 +212,16 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "2.47.6",
+          "date": "14/12/2026",
+          "items": [
+            "Dim tổng dàn đều: dim bản lề nằm phía nào thì dim tổng sang phía đối diện.",
+            "Thêm cài đặt khoảng cách từ hình tới dim bản lề.",
+            "HT hình ảnh: nút trên màn hình cỡ 112×34; gỡ dòng in chẩn đoán; tác giả hiển thị là HT."
+          ],
+          "av": "1.0.2"
+        },
+        {
           "version": "2.46.15",
           "date": "24/11/2026",
           "items": [
@@ -222,11 +232,12 @@
       ],
       "desc_en": "Build A4 layouts (2D drawings) from the model: elevations, sections, detail + overall dimensions, drill / hinge holes, title block, PDF export.",
       "releases": {
-        "2.46.15": "1.0.1"
+        "2.46.15": "1.0.1",
+        "2.47.6": "1.0.2"
       },
-      "version": "2.46.15",
-      "av": "1.0.1",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_layout_v2_46_15.rbz",
+      "version": "2.47.6",
+      "av": "1.0.2",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_layout_v2_47_6.rbz",
       "icon": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/icons/ht_layout.png"
     },
     {
