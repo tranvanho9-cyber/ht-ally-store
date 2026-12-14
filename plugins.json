@@ -104,6 +104,14 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.6.52",
+          "date": "14/12/2026",
+          "items": [
+            "Thống kê: ô logo nằm trong khung Thông tin & mẫu in, có nút xóa logo.",
+            "Tắt Thông tin & mẫu in thì Excel không đưa logo vào."
+          ]
+        },
+        {
           "version": "1.6.50",
           "date": "14/12/2026",
           "items": [
@@ -175,7 +183,8 @@
         "1.6.30": "1.0.5",
         "1.6.35": "1.0.6",
         "1.6.48": "1.0.7",
-        "1.6.50": "1.0.8"
+        "1.6.50": "1.0.8",
+        "1.6.52": "1.0.9"
       }
     },
     {
