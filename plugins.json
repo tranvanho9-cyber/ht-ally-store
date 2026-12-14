@@ -347,6 +347,30 @@
         "1.26.246": "1.0.1",
         "1.26.263": "1.0.2"
       }
+    },
+    {
+      "id": "ht_gia_cong",
+      "name": "HT gia công",
+      "desc": "Bộ công cụ gia công ván trong một thanh: khấu âm dương, bo góc, tạo mộng, liên kết, bản lề, cánh tủ, uốn cong, nối ván, khấu ván, đục khung, tiết diện, bào rãnh, dán cạnh. Tương thích ABF.",
+      "category": "Sản xuất",
+      "price": 0,
+      "loader": "HT_gia_cong.rb",
+      "folder": "HT_gia_cong",
+      "rbz_prefix": "HT_gia_cong",
+      "min_su": 2020,
+      "changelog": [
+        {
+          "version": "1.7.193",
+          "date": "15/12/2026",
+          "items": [
+            "Plugin mới trên HT Ally: bộ công cụ gia công ván (khấu, bo góc, mộng, liên kết, bản lề, cánh tủ, dán cạnh...)."
+          ]
+        }
+      ],
+      "desc_en": "A woodworking toolset in one toolbar: negative/positive notches, corner rounding, tenons, connectors, hinges, cabinet doors, bending, board joining, board notching, glass frame cutting, sections, LED grooves and edge banding. ABF compatible.",
+      "releases": {
+        "1.7.193": "1.0.1"
+      }
     }
   ]
 }
