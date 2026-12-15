@@ -396,6 +396,13 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.7.226",
+          "date": "16/12/2026",
+          "items": [
+            "Chia khung: sửa lỗi nét thừa khi bật Hèm kính hoặc Kính mô phỏng cùng Bo góc trong kiểu Cung lõm; báo rõ khi bề rộng hèm lớn hơn bán kính bo."
+          ]
+        },
+        {
           "version": "1.7.225",
           "date": "16/12/2026",
           "items": [
@@ -418,7 +425,8 @@
       "desc_en": "A woodworking toolset in one toolbar: negative/positive notches, corner rounding, tenons, connectors, hinges, cabinet doors, bending, board joining, board notching, glass frame cutting, sections, LED grooves and edge banding. ABF compatible.",
       "releases": {
         "1.7.193": "1.0.1",
-        "1.7.225": "1.0.2"
+        "1.7.225": "1.0.2",
+        "1.7.226": "1.0.3"
       }
     }
   ]
