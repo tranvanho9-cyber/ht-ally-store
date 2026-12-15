@@ -64,6 +64,18 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.17.80",
+          "date": "16/12/2026",
+          "items": [
+            "Căn chỉnh: sau khi copy, gõ *N (xN) hoặc /N rồi Enter để tạo mảng nhân hoặc chia, như lệnh copy khi Move của SketchUp.",
+            "Đường tùy biến: danh sách Tag đã lưu được ghi ra file chung, không còn mất tag khi mở lại.",
+            "Chia lam: tấm phẳng đứng mặc định lam chạy dọc theo trục Z.",
+            "Phục hồi tấm: tấm có lỗ khoét xuyên (khung ô trống) giữ lại lỗ, không còn biến thành tấm đặc.",
+            "Nút trên màn hình gọn 100×25; dọn chú thích trong mã."
+          ],
+          "av": "1.0.4"
+        },
+        {
           "version": "1.17.56",
           "date": "29/11/2026",
           "items": [
@@ -97,11 +109,12 @@
       "releases": {
         "1.16.8": "1.0.1",
         "1.17.39": "1.0.2",
-        "1.17.56": "1.0.3"
+        "1.17.56": "1.0.3",
+        "1.17.80": "1.0.4"
       },
-      "version": "1.17.56",
-      "av": "1.0.3",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_dung_hinh_v1_17_56.rbz",
+      "version": "1.17.80",
+      "av": "1.0.4",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_dung_hinh_v1_17_80.rbz",
       "icon": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/icons/ht_dung_hinh.png"
     },
     {
