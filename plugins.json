@@ -222,6 +222,14 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "2.47.16",
+          "date": "16/12/2026",
+          "items": [
+            "Thống kê nhãn lỗ khoan và bản lề khớp với HT thống kê.",
+            "Khung tên: ô Người vẽ mặc định là HT; dọn tên cũ trong mã."
+          ]
+        },
+        {
           "version": "2.47.6",
           "date": "14/12/2026",
           "items": [
@@ -241,7 +249,8 @@
       "desc_en": "Build A4 layouts (2D drawings) from the model: elevations, sections, detail + overall dimensions, drill / hinge holes, title block, PDF export.",
       "releases": {
         "2.46.15": "1.0.1",
-        "2.47.6": "1.0.2"
+        "2.47.6": "1.0.2",
+        "2.47.16": "1.0.3"
       }
     },
     {
