@@ -261,6 +261,19 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.2.123",
+          "date": "16/12/2026",
+          "items": [
+            "Xếp tấm: tô đúng khung/hình tấm (vòng, nửa tròn) khi hiển thị, chọn và kéo; di chuột nhanh hơn; nút góc dồn ván khít hơn và xếp lại đúng khi đổi cài đặt.",
+            "Nesting nhanh hơn nhiều (355 tấm: từ ~117 s xuống ~33 s).",
+            "Gắn label: đúng chiều dài thật của tấm, kể cả tấm bị scale.",
+            "Chống bay: lọc \"Cạnh ngắn ≤\" theo cạnh ngắn thật, không bỏ sót tấm nằm xiên.",
+            "Xuất DXF: có viền tấm mặt sau (lớp _ABF_PART_BORDER).",
+            "Nút trên màn hình nhỏ gọn hơn; Gắn label dùng nút biểu tượng."
+          ],
+          "av": "1.0.10"
+        },
+        {
           "version": "1.2.95",
           "date": "08/12/2026",
           "items": [
@@ -349,11 +362,12 @@
         "1.2.85": "1.0.6",
         "1.2.87": "1.0.7",
         "1.2.94": "1.0.8",
-        "1.2.95": "1.0.9"
+        "1.2.95": "1.0.9",
+        "1.2.123": "1.0.10"
       },
-      "version": "1.2.95",
-      "av": "1.0.9",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_san_xuat_v1_2_95.rbz"
+      "version": "1.2.123",
+      "av": "1.0.10",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_san_xuat_v1_2_123.rbz"
     },
     {
       "id": "ht_dinamic",
