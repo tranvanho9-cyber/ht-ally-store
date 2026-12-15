@@ -247,6 +247,15 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "2.47.16",
+          "date": "16/12/2026",
+          "items": [
+            "Thống kê nhãn lỗ khoan và bản lề khớp với HT thống kê.",
+            "Khung tên: ô Người vẽ mặc định là HT; dọn tên cũ trong mã."
+          ],
+          "av": "1.0.3"
+        },
+        {
           "version": "2.47.6",
           "date": "14/12/2026",
           "items": [
@@ -268,11 +277,12 @@
       "desc_en": "Build A4 layouts (2D drawings) from the model: elevations, sections, detail + overall dimensions, drill / hinge holes, title block, PDF export.",
       "releases": {
         "2.46.15": "1.0.1",
-        "2.47.6": "1.0.2"
+        "2.47.6": "1.0.2",
+        "2.47.16": "1.0.3"
       },
-      "version": "2.47.6",
-      "av": "1.0.2",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_layout_v2_47_6.rbz",
+      "version": "2.47.16",
+      "av": "1.0.3",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_layout_v2_47_16.rbz",
       "icon": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/icons/ht_layout.png"
     },
     {
