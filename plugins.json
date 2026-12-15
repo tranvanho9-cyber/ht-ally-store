@@ -395,6 +395,13 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.26.282",
+          "date": "16/12/2026",
+          "items": [
+            "Cập nhật HT dinamic: cải tiến và sửa lỗi; tác giả hiển thị là HT."
+          ]
+        },
+        {
           "version": "1.26.263",
           "date": "10/12/2026",
           "items": [
@@ -413,7 +420,8 @@
       "desc_en": "Quickly create furniture models (wardrobes, kitchen cabinets, beds, tables, chairs...) from production parameters. Includes a Templates tab, My templates (save, export and import .htmau files), detailed parameters, quick edit and a DC library.",
       "releases": {
         "1.26.246": "1.0.1",
-        "1.26.263": "1.0.2"
+        "1.26.263": "1.0.2",
+        "1.26.282": "1.0.3"
       }
     },
     {
