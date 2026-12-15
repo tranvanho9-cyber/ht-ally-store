@@ -227,7 +227,7 @@
     {
       "id": "ht_layout",
       "name": "HT layout",
-      "desc": "Dựng layout A4 (bản vẽ 2D) từ model: các mặt nhìn, mặt cắt, dim chi tiết + dim tổng, lỗ khoan / bản lề, khung tên, xuất PDF.",
+      "desc": "Dựng layout A4 (bản vẽ 2D) từ model: các mặt nhìn, mặt cắt, dim chi tiết + dim tổng, lỗ khoan / bản lề, khung tên, xuất PDF; xem PDF và chèn trang vào model.",
       "category": "Bản vẽ",
       "price": 0,
       "loader": "HT_layout.rb",
@@ -235,6 +235,14 @@
       "rbz_prefix": "HT_layout",
       "min_su": 2020,
       "changelog": [
+        {
+          "version": "2.48.1",
+          "date": "16/12/2026",
+          "items": [
+            "Thêm HT PDF vào bộ HT Trình Bày: xem file PDF ngay trong SketchUp, chọn trang, chọn vùng, xóa nền trắng, chèn vào model đúng tỉ lệ.",
+            "Thanh công cụ có thêm nút HT PDF; icon đồng bộ."
+          ]
+        },
         {
           "version": "2.47.16",
           "date": "16/12/2026",
@@ -260,11 +268,12 @@
           ]
         }
       ],
-      "desc_en": "Build A4 layouts (2D drawings) from the model: elevations, sections, detail + overall dimensions, drill / hinge holes, title block, PDF export.",
+      "desc_en": "Build A4 layouts (2D drawings) from the model: elevations, sections, detail + overall dimensions, drill / hinge holes, title block, PDF export; view PDF and insert pages into the model.",
       "releases": {
         "2.46.15": "1.0.1",
         "2.47.6": "1.0.2",
-        "2.47.16": "1.0.3"
+        "2.47.16": "1.0.3",
+        "2.48.1": "1.0.4"
       }
     },
     {
