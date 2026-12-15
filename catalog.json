@@ -429,6 +429,19 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.7.225",
+          "date": "16/12/2026",
+          "items": [
+            "Bào rãnh: bảng mẫu sáng đúng mẫu đang dùng; bỏ Tag LED, nhóm LED về \"Chưa gắn thẻ\".",
+            "Khấu ván: không còn cục thừa, không cắt mất mộng dương đang chồng lấn.",
+            "Uốn cong: đổi tên, các tag tạo ra nằm cùng một mặt.",
+            "Liên kết: đổi tên Lỗ cam, Chân cam, Chốt gỗ.",
+            "Bo mặt / Bo cạnh: độ mịn tự động, R đều hai bên, bắt điểm như SketchUp, rê chuột chỉ sáng cạnh, bo được khối có bậc, góc lõm liền nhau, nhập bán kính không còn nhảy về Bo góc, Ctrl+Z ổn định hơn.",
+            "Chia khung: Bo góc trong hoạt động, mặt liền không còn đường thừa."
+          ],
+          "av": "1.0.2"
+        },
+        {
           "version": "1.7.193",
           "date": "15/12/2026",
           "items": [
@@ -439,11 +452,12 @@
       ],
       "desc_en": "A woodworking toolset in one toolbar: negative/positive notches, corner rounding, tenons, connectors, hinges, cabinet doors, bending, board joining, board notching, glass frame cutting, sections, LED grooves and edge banding. ABF compatible.",
       "releases": {
-        "1.7.193": "1.0.1"
+        "1.7.193": "1.0.1",
+        "1.7.225": "1.0.2"
       },
-      "version": "1.7.193",
-      "av": "1.0.1",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_gia_cong_v1_7_193.rbz"
+      "version": "1.7.225",
+      "av": "1.0.2",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_gia_cong_v1_7_225.rbz"
     }
   ]
 }
