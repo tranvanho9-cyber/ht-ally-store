@@ -115,6 +115,17 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.6.75",
+          "date": "16/12/2026",
+          "items": [
+            "Thống kê: nhớ trạng thái tắt \"Thông tin & mẫu in\" khi mở lại; không tính tấm mặt sau; bỏ các dòng thông báo nguồn dữ liệu.",
+            "Mẫu tem mặc định gồm 2 mẫu ngang 60 x 40 và đứng 40 x 60; bỏ bớt dòng hướng dẫn và ô không dùng trong Sửa mẫu tem.",
+            "Đổi tên: các nút đổi thành Đã chọn / Kiểm tra / Cập nhật.",
+            "Nút trên màn hình của công cụ Acrylic nhỏ gọn hơn."
+          ],
+          "av": "1.0.10"
+        },
+        {
           "version": "1.6.52",
           "date": "14/12/2026",
           "items": [
@@ -204,11 +215,12 @@
         "1.6.35": "1.0.6",
         "1.6.48": "1.0.7",
         "1.6.50": "1.0.8",
-        "1.6.52": "1.0.9"
+        "1.6.52": "1.0.9",
+        "1.6.75": "1.0.10"
       },
-      "version": "1.6.52",
-      "av": "1.0.9",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_thong_ke_v1_6_52.rbz",
+      "version": "1.6.75",
+      "av": "1.0.10",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_thong_ke_v1_6_75.rbz",
       "icon": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/icons/ht_thong_ke.png"
     },
     {
