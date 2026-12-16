@@ -73,6 +73,17 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.18.27",
+          "date": "16/12/2026",
+          "items": [
+            "Độ dày: sửa lỗi không áp dụng khi chọn nhiều tấm; tấm kề dời theo hoặc co kéo cho khít, tiết diện vuông (vd 50×50) không còn bị nhầm cạnh; một lần Ctrl+Z hoàn tác trọn vẹn.",
+            "Tạo tấm: tạo được tấm khi bắt điểm vào tấm không theo trục, xoay theo màn hình, tự căn trục.",
+            "Đẩy khối: đi xuyên thanh mỏng, diện tích tiếp xúc nhỏ khi phía sau không có vật cản.",
+            "Mới: Hàn khối (gộp nhiều khối thành một).",
+            "Khóa Scale chạy được trên SketchUp 2020 trở lên; menu gom thành các nhóm cho gọn."
+          ]
+        },
+        {
           "version": "1.17.80",
           "date": "16/12/2026",
           "items": [
@@ -115,7 +126,8 @@
         "1.16.8": "1.0.1",
         "1.17.39": "1.0.2",
         "1.17.56": "1.0.3",
-        "1.17.80": "1.0.4"
+        "1.17.80": "1.0.4",
+        "1.18.27": "1.0.5"
       }
     },
     {
