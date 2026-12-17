@@ -550,6 +550,37 @@
       "version": "1.7.226",
       "av": "1.0.3",
       "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_gia_cong_v1_7_226.rbz"
+    },
+    {
+      "id": "ht_vach",
+      "name": "HT vách",
+      "desc": "Thiết kế vách CNC có hoa văn: nhận diện khung từ SketchUp, họa tiết góc và trung tâm (đặc hoặc rỗng), chèn chữ, thanh chia, tạo vách khối chuẩn CNC. Gồm cả Ảnh 3D: tạo mô hình 3D từ ảnh.",
+      "category": "Sản xuất",
+      "price": 0,
+      "loader": "HT_VACH.rb",
+      "folder": "HT_VACH",
+      "min_su": 2020,
+      "changelog": [
+        {
+          "version": "1.0.381",
+          "date": "18/12/2026",
+          "items": [
+            "Bản đầu trên HT Ally: gộp HT vách CNC và HT Ảnh 3D thành một bộ.",
+            "Họa tiết góc, trung tâm và chèn chữ có chế độ Đặc/Rỗng, xem trước đúng ngay trong khung.",
+            "Chèn nhiều chữ/họa tiết tự cân chỉnh nằm trong khung, không chồng lên nhau.",
+            "Khung chỉ hiện phần cài đặt khi đang chọn khung; THANH CHIA thay cho vẽ phào.",
+            "Giảm điểm thừa trên đường cong khi tạo vách; gọn code, bỏ phần không dùng."
+          ],
+          "av": "1.0.1"
+        }
+      ],
+      "desc_en": "Design CNC wall panels with patterns: recognise frames from SketchUp, corner and centre motifs (solid or hollow), text insert, dividers, build CNC-ready solid panels. Includes Photo 3D: build a 3D model from an image.",
+      "releases": {
+        "1.0.381": "1.0.1"
+      },
+      "version": "1.0.381",
+      "av": "1.0.1",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_VACH_v1_0_381.rbz"
     }
   ]
 }
