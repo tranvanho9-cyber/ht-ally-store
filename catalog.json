@@ -524,6 +524,16 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.7.238",
+          "date": "18/12/2026",
+          "items": [
+            "Bo góc: rê chuột vào mặt nào thì bo cạnh vuông góc ở góc gần chuột nhất (mặt nằm thì bo góc đứng), như hình xem trước; bỏ công tắc \"Bo góc tự do\".",
+            "Bo góc: sửa lỗi \"cạnh không nối đúng 2 mặt\" khi bo bằng khối cắt, tấm nguyên vẹn được khôi phục trước khi bo.",
+            "Gỡ mục menu \"Sao chép log lỗi\"."
+          ],
+          "av": "1.0.4"
+        },
+        {
           "version": "1.7.226",
           "date": "16/12/2026",
           "items": [
@@ -557,11 +567,12 @@
       "releases": {
         "1.7.193": "1.0.1",
         "1.7.225": "1.0.2",
-        "1.7.226": "1.0.3"
+        "1.7.226": "1.0.3",
+        "1.7.238": "1.0.4"
       },
-      "version": "1.7.226",
-      "av": "1.0.3",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_gia_cong_v1_7_226.rbz"
+      "version": "1.7.238",
+      "av": "1.0.4",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_gia_cong_v1_7_238.rbz"
     },
     {
       "id": "ht_vach",

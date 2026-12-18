@@ -471,6 +471,15 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.7.238",
+          "date": "18/12/2026",
+          "items": [
+            "Bo góc: rê chuột vào mặt nào thì bo cạnh vuông góc ở góc gần chuột nhất (mặt nằm thì bo góc đứng), như hình xem trước; bỏ công tắc \"Bo góc tự do\".",
+            "Bo góc: sửa lỗi \"cạnh không nối đúng 2 mặt\" khi bo bằng khối cắt, tấm nguyên vẹn được khôi phục trước khi bo.",
+            "Gỡ mục menu \"Sao chép log lỗi\"."
+          ]
+        },
+        {
           "version": "1.7.226",
           "date": "16/12/2026",
           "items": [
@@ -501,7 +510,8 @@
       "releases": {
         "1.7.193": "1.0.1",
         "1.7.225": "1.0.2",
-        "1.7.226": "1.0.3"
+        "1.7.226": "1.0.3",
+        "1.7.238": "1.0.4"
       }
     },
     {
