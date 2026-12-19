@@ -73,6 +73,16 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.18.80",
+          "date": "19/12/2026",
+          "items": [
+            "Đẩy khối: cho xuyên thanh mỏng dưới 100 mm (cả đẩy ra và rút về); mũi tên vuông góc với cạnh, chỉ hiện ở cạnh có vật tham chiếu; thông báo ngắn thay hộp thoại.",
+            "COPY TẤM: khi tắt Mặt mở rộng, lấy khung tới vật cản, sâu bằng đợt.",
+            "Khóa Scale: gõ số không cần mm, tự bật X-ray khi Scale.",
+            "Xoay: giữ trục sau khi click. Xoay và Cân chỉnh: Ctrl chỉ copy 1 lần."
+          ]
+        },
+        {
           "version": "1.18.28",
           "date": "18/12/2026",
           "items": [
@@ -138,7 +148,8 @@
         "1.17.56": "1.0.3",
         "1.17.80": "1.0.4",
         "1.18.27": "1.0.5",
-        "1.18.28": "1.0.6"
+        "1.18.28": "1.0.6",
+        "1.18.80": "1.0.7"
       }
     },
     {
