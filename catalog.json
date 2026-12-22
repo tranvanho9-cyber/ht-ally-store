@@ -79,6 +79,15 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.18.90",
+          "date": "23/12/2026",
+          "items": [
+            "Đẩy khối: mũi tên xem trước vuông góc với cạnh.",
+            "Đổi độ dày: mộng đi theo mặt ván khi độ dày thay đổi."
+          ],
+          "av": "1.0.9"
+        },
+        {
           "version": "1.18.87",
           "date": "22/12/2026",
           "items": [
@@ -173,11 +182,12 @@
         "1.18.27": "1.0.5",
         "1.18.28": "1.0.6",
         "1.18.80": "1.0.7",
-        "1.18.87": "1.0.8"
+        "1.18.87": "1.0.8",
+        "1.18.90": "1.0.9"
       },
-      "version": "1.18.87",
-      "av": "1.0.8",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_dung_hinh_v1_18_87.rbz",
+      "version": "1.18.90",
+      "av": "1.0.9",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_dung_hinh_v1_18_90.rbz",
       "icon": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/icons/ht_dung_hinh.png"
     },
     {
@@ -399,6 +409,16 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.2.145",
+          "date": "23/12/2026",
+          "items": [
+            "Gắn label và Nesting: nhận ván có mặt cạnh nghiêng nhẹ.",
+            "Xuất DXF: gộp rãnh chồng nhau (giữ nguyên rãnh vòng như rãnh kính).",
+            "Sửa chữ số 9 trong số thứ tự tấm khi xuất DXF."
+          ],
+          "av": "1.0.13"
+        },
+        {
           "version": "1.2.140",
           "date": "22/12/2026",
           "items": [
@@ -523,11 +543,12 @@
         "1.2.95": "1.0.9",
         "1.2.123": "1.0.10",
         "1.2.126": "1.0.11",
-        "1.2.140": "1.0.12"
+        "1.2.140": "1.0.12",
+        "1.2.145": "1.0.13"
       },
-      "version": "1.2.140",
-      "av": "1.0.12",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_san_xuat_v1_2_140.rbz"
+      "version": "1.2.145",
+      "av": "1.0.13",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_san_xuat_v1_2_145.rbz"
     },
     {
       "id": "ht_dinamic",

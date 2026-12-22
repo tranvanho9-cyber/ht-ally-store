@@ -73,6 +73,14 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.18.90",
+          "date": "23/12/2026",
+          "items": [
+            "Đẩy khối: mũi tên xem trước vuông góc với cạnh.",
+            "Đổi độ dày: mộng đi theo mặt ván khi độ dày thay đổi."
+          ]
+        },
+        {
           "version": "1.18.87",
           "date": "22/12/2026",
           "items": [
@@ -159,7 +167,8 @@
         "1.18.27": "1.0.5",
         "1.18.28": "1.0.6",
         "1.18.80": "1.0.7",
-        "1.18.87": "1.0.8"
+        "1.18.87": "1.0.8",
+        "1.18.90": "1.0.9"
       }
     },
     {
@@ -359,6 +368,15 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.2.145",
+          "date": "23/12/2026",
+          "items": [
+            "Gắn label và Nesting: nhận ván có mặt cạnh nghiêng nhẹ.",
+            "Xuất DXF: gộp rãnh chồng nhau (giữ nguyên rãnh vòng như rãnh kính).",
+            "Sửa chữ số 9 trong số thứ tự tấm khi xuất DXF."
+          ]
+        },
+        {
           "version": "1.2.140",
           "date": "22/12/2026",
           "items": [
@@ -471,7 +489,8 @@
         "1.2.95": "1.0.9",
         "1.2.123": "1.0.10",
         "1.2.126": "1.0.11",
-        "1.2.140": "1.0.12"
+        "1.2.140": "1.0.12",
+        "1.2.145": "1.0.13"
       }
     },
     {
