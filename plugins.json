@@ -539,6 +539,17 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.7.263",
+          "date": "23/12/2026",
+          "items": [
+            "Tạo mộng: \"Hở mộng\" đổi thành \"Cách nhau\"; chặn dán cạnh mặc định bật; mộng âm sát cạnh chặn; nhớ mẫu giữa các file; Tiết diện ghi đè chỉ thay dải cùng hướng.",
+            "Dán cạnh: ván ngang bằng không bị coi là chạm; nhận cạnh trong ô khoét; lấy độ dày thật khi ván bị scale (kể cả không đều); chọn hai mặt lớn song song; xóa nẹp ván mỏng; dán tay tự bỏ chặn.",
+            "Khấu: tự dọn mặt chắn, không chặn cạnh bị dựng lại.",
+            "Bào rãnh: gộp các rãnh chồng nhau thành một viền.",
+            "Uốn cong: \"Mở rộng biên\" nhận số âm để rút ngắn rãnh."
+          ]
+        },
+        {
           "version": "1.7.244",
           "date": "22/12/2026",
           "items": [
@@ -589,7 +600,8 @@
         "1.7.225": "1.0.2",
         "1.7.226": "1.0.3",
         "1.7.238": "1.0.4",
-        "1.7.244": "1.0.5"
+        "1.7.244": "1.0.5",
+        "1.7.263": "1.0.6"
       }
     },
     {
