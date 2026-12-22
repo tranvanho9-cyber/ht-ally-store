@@ -73,6 +73,15 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.18.87",
+          "date": "22/12/2026",
+          "items": [
+            "COPY TẤM: khi tắt Mặt mở rộng, khung lấy đúng cả khoảng trống giữa các ván cùng mức (kệ trái + kệ phải, đáy tủ, hông tủ), không còn thu thành thanh mỏng.",
+            "Phục hồi tấm: bỏ nút Xoay vân và nút Căn trục, luôn xoay vân và căn trục.",
+            "Cắt đôi: bỏ nút XÉO 45°, ĐỔI MẶT, dòng \"Xéo trục kia\" và bảng cài đặt bên trái."
+          ]
+        },
+        {
           "version": "1.18.80",
           "date": "19/12/2026",
           "items": [
@@ -149,7 +158,8 @@
         "1.17.80": "1.0.4",
         "1.18.27": "1.0.5",
         "1.18.28": "1.0.6",
-        "1.18.80": "1.0.7"
+        "1.18.80": "1.0.7",
+        "1.18.87": "1.0.8"
       }
     },
     {
