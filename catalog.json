@@ -586,6 +586,16 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.7.244",
+          "date": "22/12/2026",
+          "items": [
+            "Bào rãnh: \"Cách mép\" tính từ mặt tấm đứng sát cạnh (tấm hậu, vách); không có tấm vật cản thì tính từ cạnh của chính tấm được bào.",
+            "Bo góc: bo 1 góc không bị giới hạn bởi góc kề nhau (chỉ \"Bo tất cả\" giữ giới hạn).",
+            "Khấu ván: thoát lệnh khi chưa khử dao thì hiện lại tất cả ván bị ẩn lúc khấu."
+          ],
+          "av": "1.0.5"
+        },
+        {
           "version": "1.7.238",
           "date": "18/12/2026",
           "items": [
@@ -630,11 +640,12 @@
         "1.7.193": "1.0.1",
         "1.7.225": "1.0.2",
         "1.7.226": "1.0.3",
-        "1.7.238": "1.0.4"
+        "1.7.238": "1.0.4",
+        "1.7.244": "1.0.5"
       },
-      "version": "1.7.238",
-      "av": "1.0.4",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_gia_cong_v1_7_238.rbz"
+      "version": "1.7.244",
+      "av": "1.0.5",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_gia_cong_v1_7_244.rbz"
     },
     {
       "id": "ht_vach",
