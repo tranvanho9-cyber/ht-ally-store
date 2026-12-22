@@ -359,6 +359,17 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.2.140",
+          "date": "22/12/2026",
+          "items": [
+            "Kiểm tra: tách Dynamic Component khỏi Component thường; Loại ván đo độ dày giống Nesting.",
+            "Đồng bộ: bỏ nút Thông tin.",
+            "Xếp tấm: giữ màu tô khi dựng lại bị rỗng tạm; nút dồn tự tách ván chồng lấn (thử các góc khác khi hết chỗ); bỏ nút Xếp tự do.",
+            "Chống Bay: bỏ nút Hiện sau thoát, luôn bật.",
+            "Nesting: nhãn hàng tự đổi phía khi xoay view."
+          ]
+        },
+        {
           "version": "1.2.126",
           "date": "18/12/2026",
           "items": [
@@ -459,7 +470,8 @@
         "1.2.94": "1.0.8",
         "1.2.95": "1.0.9",
         "1.2.123": "1.0.10",
-        "1.2.126": "1.0.11"
+        "1.2.126": "1.0.11",
+        "1.2.140": "1.0.12"
       }
     },
     {
