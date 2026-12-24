@@ -73,6 +73,15 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.18.95",
+          "date": "24/12/2026",
+          "items": [
+            "Đẩy khối: mũi tên xem trước chỉ đúng hướng đẩy thật, hướng ra phía cạnh đang chọn.",
+            "Đẩy khối: giữ Ctrl không còn giật lag.",
+            "Đẩy khối: phím mũi tên khóa hướng đẩy theo trục (→ X, ← Y, ↑ Z; bấm lại hoặc ↓ để bỏ khóa)."
+          ]
+        },
+        {
           "version": "1.18.90",
           "date": "23/12/2026",
           "items": [
@@ -168,7 +177,8 @@
         "1.18.28": "1.0.6",
         "1.18.80": "1.0.7",
         "1.18.87": "1.0.8",
-        "1.18.90": "1.0.9"
+        "1.18.90": "1.0.9",
+        "1.18.95": "1.0.10"
       }
     },
     {
