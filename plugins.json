@@ -73,6 +73,17 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.18.103",
+          "date": "24/12/2026",
+          "items": [
+            "Menu và phím tắt: tên ngắn gọn (chỉ tên chức năng), menu phẳng không chia nhóm. Phím tắt đã gán trước đây cần gán lại.",
+            "Chia lam: bỏ dòng Xem trước, nút TẠO TỪ CHỌN và các nút trên màn hình; mọi thông số theo bảng cài đặt.",
+            "Cài đặt tự nhớ khi đổi bản SketchUp hoặc đổi máy: tự lấy từ bản SketchUp khác và tự sao lưu ra %APPDATA%\\HT.",
+            "Đường tùy biến: tự nhập Tag đã lưu từ bản SketchUp khác.",
+            "Dọn code không dùng, gọn và nhẹ hơn."
+          ]
+        },
+        {
           "version": "1.18.95",
           "date": "24/12/2026",
           "items": [
@@ -178,7 +189,8 @@
         "1.18.80": "1.0.7",
         "1.18.87": "1.0.8",
         "1.18.90": "1.0.9",
-        "1.18.95": "1.0.10"
+        "1.18.95": "1.0.10",
+        "1.18.103": "1.0.11"
       }
     },
     {
