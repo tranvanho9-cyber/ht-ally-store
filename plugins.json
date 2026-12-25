@@ -418,6 +418,14 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.2.152",
+          "date": "25/12/2026",
+          "items": [
+            "Xuất DXF tách riêng: các thư mục vật liệu nằm trong thư mục con DXF-KHONG-SAN-XUAT của thư mục dự án.",
+            "Chữ vẽ trên màn hình sắc nét hơn."
+          ]
+        },
+        {
           "version": "1.2.145",
           "date": "23/12/2026",
           "items": [
@@ -540,7 +548,8 @@
         "1.2.123": "1.0.10",
         "1.2.126": "1.0.11",
         "1.2.140": "1.0.12",
-        "1.2.145": "1.0.13"
+        "1.2.145": "1.0.13",
+        "1.2.152": "1.0.14"
       }
     },
     {
