@@ -79,6 +79,15 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.18.107",
+          "date": "25/12/2026",
+          "items": [
+            "Giấy phép: các lệnh trong menu Căn chỉnh và Rã DC nay cũng qua cổng giấy phép như thanh công cụ.",
+            "Dọn thêm code không dùng, gọn và nhẹ hơn; chức năng không đổi."
+          ],
+          "av": "1.0.12"
+        },
+        {
           "version": "1.18.103",
           "date": "24/12/2026",
           "items": [
@@ -207,11 +216,12 @@
         "1.18.87": "1.0.8",
         "1.18.90": "1.0.9",
         "1.18.95": "1.0.10",
-        "1.18.103": "1.0.11"
+        "1.18.103": "1.0.11",
+        "1.18.107": "1.0.12"
       },
-      "version": "1.18.103",
-      "av": "1.0.11",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_dung_hinh_v1_18_103.rbz",
+      "version": "1.18.107",
+      "av": "1.0.12",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_dung_hinh_v1_18_107.rbz",
       "icon": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/icons/ht_dung_hinh.png"
     },
     {
