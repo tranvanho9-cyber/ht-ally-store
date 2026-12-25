@@ -235,6 +235,15 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.6.89",
+          "date": "25/12/2026",
+          "items": [
+            "In tem: hiện đủ các cạnh nẹp cho tấm có khoét hoặc tấm có tọa độ sheet bị dẹt.",
+            "Chữ trên màn hình và tem sắc nét hơn."
+          ],
+          "av": "1.0.15"
+        },
+        {
           "version": "1.6.86",
           "date": "23/12/2026",
           "items": [
@@ -377,11 +386,12 @@
         "1.6.77": "1.0.11",
         "1.6.80": "1.0.12",
         "1.6.83": "1.0.13",
-        "1.6.86": "1.0.14"
+        "1.6.86": "1.0.14",
+        "1.6.89": "1.0.15"
       },
-      "version": "1.6.86",
-      "av": "1.0.14",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_thong_ke_v1_6_86.rbz",
+      "version": "1.6.89",
+      "av": "1.0.15",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_thong_ke_v1_6_89.rbz",
       "icon": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/icons/ht_thong_ke.png"
     },
     {
