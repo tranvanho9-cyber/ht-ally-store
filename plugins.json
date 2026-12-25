@@ -608,6 +608,14 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.7.265",
+          "date": "25/12/2026",
+          "items": [
+            "Cài đặt mẫu (Bào rãnh...): mẫu vừa chọn luôn được tích; mở file mới hoặc bản SketchUp mới thì tự áp lại đúng thông số của mẫu.",
+            "Tiết diện: tạo được trên tấm đã bị khấu hoặc khoét chỗ giao nhau."
+          ]
+        },
+        {
           "version": "1.7.263",
           "date": "23/12/2026",
           "items": [
@@ -670,7 +678,8 @@
         "1.7.226": "1.0.3",
         "1.7.238": "1.0.4",
         "1.7.244": "1.0.5",
-        "1.7.263": "1.0.6"
+        "1.7.263": "1.0.6",
+        "1.7.265": "1.0.7"
       }
     },
     {

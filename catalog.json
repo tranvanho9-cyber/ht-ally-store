@@ -675,6 +675,15 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.7.265",
+          "date": "25/12/2026",
+          "items": [
+            "Cài đặt mẫu (Bào rãnh...): mẫu vừa chọn luôn được tích; mở file mới hoặc bản SketchUp mới thì tự áp lại đúng thông số của mẫu.",
+            "Tiết diện: tạo được trên tấm đã bị khấu hoặc khoét chỗ giao nhau."
+          ],
+          "av": "1.0.7"
+        },
+        {
           "version": "1.7.263",
           "date": "23/12/2026",
           "items": [
@@ -743,11 +752,12 @@
         "1.7.226": "1.0.3",
         "1.7.238": "1.0.4",
         "1.7.244": "1.0.5",
-        "1.7.263": "1.0.6"
+        "1.7.263": "1.0.6",
+        "1.7.265": "1.0.7"
       },
-      "version": "1.7.263",
-      "av": "1.0.6",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_gia_cong_v1_7_263.rbz"
+      "version": "1.7.265",
+      "av": "1.0.7",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_gia_cong_v1_7_265.rbz"
     },
     {
       "id": "ht_vach",
