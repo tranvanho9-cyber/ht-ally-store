@@ -8,7 +8,7 @@
   },
   "hub": {
     "rbz_prefix": "HT_Ally",
-    "notes": "Nút quay về bản trước hiện số theo kiểu mới (ví dụ Về v1.0.1)."
+    "notes": "Mở SketchUp: hiện thông báo trên màn hình khi plugin đã cài có bản mới."
   },
   "plugins": [
     {
