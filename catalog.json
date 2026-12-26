@@ -637,6 +637,19 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.26.407",
+          "date": "27/12/2026",
+          "items": [
+            "Bảng cài đặt chung: chia nhiều khung riêng theo nhóm thông số / chi tiết cho từng mẫu; hẹp lại, ô số và ô chọn vừa chữ; bỏ chữ mm sau số và bỏ chữ \"Cài đặt chung\" ở tiêu đề.",
+            "Đổi tên cho gọn: Khung chân, Kiểu đáy, Hở trên / dưới, Âm đáy, Hạ khóa, Ô máy hút, Rộng ô, Cánh ngang / dọc, Hướng cánh, Rộng nằm / đứng, SL ngang / đứng; Hở giữa 2 cánh hiện bằng mũi tên.",
+            "Cánh: thêm Kiểu cánh ngay trong bảng; Ô tủ rượu: nhập được Dài / Cao; Móc tay: Chia giữa; Tủ TV bỏ Rộng bạ viền.",
+            "Sửa nhanh chọn được cả đối tượng thường; Đo góc xoay cạnh xéo về camera; Giường / Đầu giường hộp có mặc định mới.",
+            "Tab Mẫu: ảnh xem trước vẫn chụp được khi Sửa nhanh đang bật và giữ ảnh khi cài bản mới.",
+            "Bỏ ghi nhật ký ra file và in Ruby Console."
+          ],
+          "av": "1.0.6"
+        },
+        {
           "version": "1.26.398",
           "date": "27/12/2026",
           "items": [
@@ -694,11 +707,12 @@
         "1.26.263": "1.0.2",
         "1.26.282": "1.0.3",
         "1.26.314": "1.0.4",
-        "1.26.398": "1.0.5"
+        "1.26.398": "1.0.5",
+        "1.26.407": "1.0.6"
       },
-      "version": "1.26.398",
-      "av": "1.0.5",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_dinamic_v1_26_398.rbz"
+      "version": "1.26.407",
+      "av": "1.0.6",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_dinamic_v1_26_407.rbz"
     },
     {
       "id": "ht_gia_cong",
