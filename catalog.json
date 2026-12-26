@@ -464,6 +464,16 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.2.157",
+          "date": "27/12/2026",
+          "items": [
+            "Chống bay: chạy đúng ở chế độ Đường và Tự do.",
+            "Bỏ nút Dồn ván ở thanh giữa.",
+            "Icon và khung nút Gắn nhãn, Xếp tấm, Chống bay sắc nét hơn."
+          ],
+          "av": "1.0.15"
+        },
+        {
           "version": "1.2.152",
           "date": "25/12/2026",
           "items": [
@@ -609,11 +619,12 @@
         "1.2.126": "1.0.11",
         "1.2.140": "1.0.12",
         "1.2.145": "1.0.13",
-        "1.2.152": "1.0.14"
+        "1.2.152": "1.0.14",
+        "1.2.157": "1.0.15"
       },
-      "version": "1.2.152",
-      "av": "1.0.14",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_san_xuat_v1_2_152.rbz"
+      "version": "1.2.157",
+      "av": "1.0.15",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_san_xuat_v1_2_157.rbz"
     },
     {
       "id": "ht_dinamic",
