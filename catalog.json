@@ -626,6 +626,20 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.26.398",
+          "date": "27/12/2026",
+          "items": [
+            "Chọn nhiều mẫu cùng lúc; nhấp đúp vào model để chọn chi tiết.",
+            "Đổi mẫu cánh vẫn giữ Dài / Cao đang chỉnh.",
+            "Tủ TV: bỏ Bạ trước, bỏ Phủ chân khi bo.",
+            "Giường: trụ và dải ván liền khối, xương đôi viền, song chạm vai / đuôi, thêm Cao thanh trên.",
+            "Giường: hộc kéo theo mẫu Hộc kéo, MNK có hở trái / phải / trên / dưới / giữa, xương trên che khe hở MNK.",
+            "Giường: cửa sổ Cài đặt có mục Ngăn kéo giường và MNK giường (dùng chung cho trái / phải / đuôi); bảng cài đặt nhanh có hàng Ngăn kéo, MNK kéo đổi chỗ được.",
+            "Giường: xương đứng ở góc đuôi và vai không bị mất khi có ngăn kéo; vai không chồng lên xương đuôi."
+          ],
+          "av": "1.0.5"
+        },
+        {
           "version": "1.26.314",
           "date": "18/12/2026",
           "items": [
@@ -668,11 +682,12 @@
         "1.26.246": "1.0.1",
         "1.26.263": "1.0.2",
         "1.26.282": "1.0.3",
-        "1.26.314": "1.0.4"
+        "1.26.314": "1.0.4",
+        "1.26.398": "1.0.5"
       },
-      "version": "1.26.314",
-      "av": "1.0.4",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_dinamic_v1_26_314.rbz"
+      "version": "1.26.398",
+      "av": "1.0.5",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_dinamic_v1_26_398.rbz"
     },
     {
       "id": "ht_gia_cong",
