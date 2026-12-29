@@ -23,6 +23,16 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "3.14.31",
+          "date": "30/12/2026",
+          "items": [
+            "Sửa mất yêu thích, gần đây, nhóm yêu thích và thư mục thư viện khi mở lại file.",
+            "Con trỏ Hút màu chỉ còn viền ống hút.",
+            "Cây cọ khi tô mang màu của vật liệu vừa hút.",
+            "Icon đúng màu #4A9DEB."
+          ]
+        },
+        {
           "version": "3.14.24",
           "date": "16/12/2026",
           "items": [
@@ -58,7 +68,8 @@
       "releases": {
         "3.14.8": "1.0.1",
         "3.14.15": "1.0.2",
-        "3.14.24": "1.0.3"
+        "3.14.24": "1.0.3",
+        "3.14.31": "1.0.4"
       }
     },
     {
