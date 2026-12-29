@@ -666,6 +666,18 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.7.295",
+          "date": "30/12/2026",
+          "items": [
+            "Khấu Ván: giữ nguyên mộng khi khấu; ván trả về như cũ khi một phép khấu hỏng; bỏ qua dao chạm dưới 1 mm; nút TIẾP TỤC đặt trước KHỬ DAO.",
+            "Tạo mộng: gộp mộng sát nhau, nhớ cài đặt Cách nhau, không tạo khi hai ván không sát hoặc lệch mép, bỏ qua khe mộng cũ khi kiểm tra lệch mép.",
+            "Dán cạnh: đổi độ dày nẹp cập nhật cả ván đã dán; không dán cạnh lấn vào ván khác hoặc cạnh có mộng âm sát mép.",
+            "Uốn cong: xương có vật liệu và đầu xương thẳng.",
+            "Tiết diện: lấy phần dao lấn vào ván, tạo ở mặt hướng về camera.",
+            "Thông báo lỗi ngắn gọn, có mũi tên đỏ chỉ đúng chỗ không làm được."
+          ]
+        },
+        {
           "version": "1.7.265",
           "date": "25/12/2026",
           "items": [
@@ -737,7 +749,8 @@
         "1.7.238": "1.0.4",
         "1.7.244": "1.0.5",
         "1.7.263": "1.0.6",
-        "1.7.265": "1.0.7"
+        "1.7.265": "1.0.7",
+        "1.7.295": "1.0.8"
       }
     },
     {
