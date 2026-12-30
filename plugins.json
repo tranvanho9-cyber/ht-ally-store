@@ -8,7 +8,7 @@
   },
   "hub": {
     "rbz_prefix": "HT_Ally",
-    "notes": "Mở SketchUp: hiện thông báo trên màn hình khi plugin đã cài có bản mới."
+    "notes": "Sửa: thông báo có bản mới hiện ngay sau khi mở SketchUp, không cần bấm vào HT Ally."
   },
   "plugins": [
     {
