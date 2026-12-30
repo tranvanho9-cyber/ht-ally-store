@@ -487,6 +487,15 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.2.196",
+          "date": "31/12/2026",
+          "items": [
+            "Cập nhật HT sản xuất 1.2.196: cải tiến và sửa lỗi.",
+            "Xếp tấm: gỡ bộ đo thời gian dùng khi phát triển, rê chuột nhẹ hơn."
+          ],
+          "av": "1.0.17"
+        },
+        {
           "version": "1.2.188",
           "date": "30/12/2026",
           "items": [
@@ -656,11 +665,12 @@
         "1.2.145": "1.0.13",
         "1.2.152": "1.0.14",
         "1.2.157": "1.0.15",
-        "1.2.188": "1.0.16"
+        "1.2.188": "1.0.16",
+        "1.2.196": "1.0.17"
       },
-      "version": "1.2.188",
-      "av": "1.0.16",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_san_xuat_v1_2_188.rbz"
+      "version": "1.2.196",
+      "av": "1.0.17",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_san_xuat_v1_2_196.rbz"
     },
     {
       "id": "ht_dinamic",
