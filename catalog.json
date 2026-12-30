@@ -785,6 +785,15 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.7.297",
+          "date": "31/12/2026",
+          "items": [
+            "Cập nhật HT gia công 1.7.297: cải tiến và sửa lỗi.",
+            "Dọn file ảnh thừa, gói nhẹ hơn."
+          ],
+          "av": "1.0.9"
+        },
+        {
           "version": "1.7.295",
           "date": "30/12/2026",
           "items": [
@@ -877,11 +886,12 @@
         "1.7.244": "1.0.5",
         "1.7.263": "1.0.6",
         "1.7.265": "1.0.7",
-        "1.7.295": "1.0.8"
+        "1.7.295": "1.0.8",
+        "1.7.297": "1.0.9"
       },
-      "version": "1.7.295",
-      "av": "1.0.8",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_gia_cong_v1_7_295.rbz"
+      "version": "1.7.297",
+      "av": "1.0.9",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_gia_cong_v1_7_297.rbz"
     },
     {
       "id": "ht_vach",
