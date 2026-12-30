@@ -102,6 +102,14 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.18.129",
+          "date": "31/12/2026",
+          "items": [
+            "Cập nhật HT dựng hình 1.18.129: cải tiến và sửa lỗi."
+          ],
+          "av": "1.0.13"
+        },
+        {
           "version": "1.18.107",
           "date": "25/12/2026",
           "items": [
@@ -240,11 +248,12 @@
         "1.18.90": "1.0.9",
         "1.18.95": "1.0.10",
         "1.18.103": "1.0.11",
-        "1.18.107": "1.0.12"
+        "1.18.107": "1.0.12",
+        "1.18.129": "1.0.13"
       },
-      "version": "1.18.107",
-      "av": "1.0.12",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_dung_hinh_v1_18_107.rbz",
+      "version": "1.18.129",
+      "av": "1.0.13",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_dung_hinh_v1_18_129.rbz",
       "icon": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/icons/ht_dung_hinh.png"
     },
     {
