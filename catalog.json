@@ -673,6 +673,19 @@
       "min_su": 2020,
       "changelog": [
         {
+          "version": "1.26.483",
+          "date": "31/12/2026",
+          "items": [
+            "Cánh: thêm kiểu Mây (khung ván + tấm mây, chỉnh Rộng khung / Dày mây / Mắt mây); dùng được cho Cánh mở, Cánh lật, MNK và Cánh lùa. Cánh lùa chuyển qua lại với Cánh mở ngay trong Kiểu cánh.",
+            "Bàn: thêm Cao MNK, Bo trái / phải dạng khối, Lọt cánh (mặc định bật), Chùm hậu, MNK có Shaker và Hở giữa; mặt bàn đôi + thanh có lớp trên đặc; bỏ dạng thanh của hông.",
+            "Tủ TV: tách Ngăn kéo riêng (có bật tắt và cài đặt), các hộc kéo rộng bằng nhau, hộc kéo đến sát thanh chặn trên.",
+            "Giường: Đầu / Đuôi / Vai có 3 kiểu (Đơn, Đôi xương, Đôi 2 tấm); bỏ Dày vạt; Lọt nệm lên ngay dưới Kiểu nệm.",
+            "Bàn, Giường, Tủ TV lấy mặc định hộc kéo theo mẫu Ngăn kéo và hở cánh theo mẫu Cánh.",
+            "Đổi tên chi tiết cho gọn: Thành trái NK, Thành phải NK, Sấn, Móc tay, Chặn NK, Chỉ nóc, Đỡ đá trước / sau; Tủ cơ bản gộp Số tủ và Cao tủ chung một khung."
+          ],
+          "av": "1.0.7"
+        },
+        {
           "version": "1.26.407",
           "date": "27/12/2026",
           "items": [
@@ -744,11 +757,12 @@
         "1.26.282": "1.0.3",
         "1.26.314": "1.0.4",
         "1.26.398": "1.0.5",
-        "1.26.407": "1.0.6"
+        "1.26.407": "1.0.6",
+        "1.26.483": "1.0.7"
       },
-      "version": "1.26.407",
-      "av": "1.0.6",
-      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_dinamic_v1_26_407.rbz"
+      "version": "1.26.483",
+      "av": "1.0.7",
+      "rbz_url": "https://raw.githubusercontent.com/tranvanho9-cyber/ht-ally-store/main/rbz/HT_dinamic_v1_26_483.rbz"
     },
     {
       "id": "ht_gia_cong",
